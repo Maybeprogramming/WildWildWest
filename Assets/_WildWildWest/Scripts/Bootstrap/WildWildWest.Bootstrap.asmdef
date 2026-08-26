@@ -1,0 +1,21 @@
+{
+    "name": "WildWildWest.Bootstrap",
+    "rootNamespace": "WildWildWest.Bootstrap",
+    "references": [
+        "WildWildWest.Core",
+        "WildWildWest.Infrastructure",
+        "WildWildWest.Gameplay",
+        "WildWildWest.UI",
+        "WildWildWest.Effects",
+        "Unity.AI.Navigation"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

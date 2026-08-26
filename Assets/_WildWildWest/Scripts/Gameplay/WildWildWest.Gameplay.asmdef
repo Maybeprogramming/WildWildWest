@@ -1,0 +1,19 @@
+{
+    "name": "WildWildWest.Gameplay",
+    "rootNamespace": "WildWildWest.Gameplay",
+    "references": [
+        "WildWildWest.Core",
+        "WildWildWest.Infrastructure",
+        "WildWildWest.UI",
+        "Unity.AI.Navigation"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

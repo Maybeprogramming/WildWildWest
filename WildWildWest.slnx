@@ -1,3 +1,10 @@
 ﻿<Solution>
-  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="WildWildWest.Infrastructure.csproj" />
+  <Project Path="WildWildWest.Core.csproj" />
+  <Project Path="WildWildWest.EditorTools.csproj" />
+  <Project Path="WildWildWest.Tests.EditMode.csproj" />
+  <Project Path="WildWildWest.Gameplay.csproj" />
+  <Project Path="WildWildWest.UI.csproj" />
+  <Project Path="WildWildWest.Effects.csproj" />
+  <Project Path="WildWildWest.Bootstrap.csproj" />
 </Solution>

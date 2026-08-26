@@ -1,0 +1,25 @@
+{
+    "name": "WildWildWest.Tests.PlayMode",
+    "rootNamespace": "WildWildWest.Tests.PlayMode",
+    "references": [
+        "WildWildWest.Core",
+        "WildWildWest.Infrastructure",
+        "WildWildWest.Gameplay",
+        "WildWildWest.Bootstrap",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

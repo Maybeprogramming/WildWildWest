@@ -1,0 +1,29 @@
+{
+    "name": "WildWildWest.EditorTools",
+    "rootNamespace": "WildWildWest.EditorTools",
+    "references": [
+        "WildWildWest.Core",
+        "WildWildWest.Infrastructure",
+        "WildWildWest.Gameplay",
+        "WildWildWest.UI",
+        "WildWildWest.Effects",
+        "WildWildWest.Bootstrap",
+        "Unity.AI.Navigation",
+        "Unity.AI.Navigation.Editor",
+        "Unity.TextMeshPro",
+        "Unity.TextMeshPro.Editor",
+        "UnityEngine.UI",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
